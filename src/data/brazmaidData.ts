@@ -1,6 +1,6 @@
 export const BRAZMAID_INFO = {
   brand: "BrazMaid",
-  prototypeCredit: "Prototype by Dixio for CMT Catering",
+  prototypeCredit: "Prototype by Dixio for BrazMaid",
   phoneDisplay: "(656) 252-6625",
   phoneHref: "tel:6562526625",
   email: "brazmaidfl@gmail.com",
